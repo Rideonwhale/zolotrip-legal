@@ -1,0 +1,55 @@
+<!-- ===================================================================
+     ZoloTrip — "Get the app" block for the legal pages
+     -------------------------------------------------------------
+     Paste this into BOTH pages of the zolotrip-legal site:
+         terms.html
+         privacy.html
+     Put it just before the closing  </body>  tag.
+
+     Why this exists: people reach these two pages from shared links
+     and from the Play Store listing. Until now the page ended with
+     the legal text and nothing else — a reader who wanted the app
+     had no way to get to it and simply left.
+
+     Everything is inline (no stylesheet, no script, no font), so it
+     works on whatever the rest of the page looks like, including
+     dark mode, and it cannot break the page it is pasted into.
+     =================================================================== -->
+
+<div style="max-width:680px;margin:48px auto 32px;padding:20px 18px;
+            border:1px solid rgba(128,128,128,.35);border-radius:14px;
+            font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+            text-align:center;">
+
+  <div style="font-size:19px;font-weight:700;margin-bottom:6px;">
+    ZoloTrip
+  </div>
+
+  <div style="font-size:14px;line-height:1.55;opacity:.78;margin-bottom:16px;">
+    Find people going the same way — trips, plans and places, on one map.<br>
+    <span style="opacity:.85;">
+      जो आपके रास्ते जा रहे हैं, उन्हें ढूँढिए।
+    </span>
+  </div>
+
+  <a href="https://play.google.com/store/apps/details?id=com.civorra.zolotrip&amp;pcampaignid=web_share"
+     style="display:inline-block;padding:13px 26px;border-radius:10px;
+            background:#0d6e66;color:#ffffff;text-decoration:none;
+            font-size:15px;font-weight:700;">
+    Get it on Google Play
+  </a>
+
+  <!-- The link is also written out as plain text on purpose: some
+       in-app browsers (WhatsApp, Instagram) strip or break buttons,
+       and then the reader has nothing to copy. -->
+  <div style="font-size:11.5px;line-height:1.5;opacity:.6;margin-top:14px;
+              word-break:break-all;">
+    play.google.com/store/apps/details?id=com.civorra.zolotrip
+  </div>
+
+  <div style="font-size:12px;opacity:.6;margin-top:16px;">
+    Civorra &middot;
+    <a href="mailto:grievance@civorra.com"
+       style="color:inherit;">grievance@civorra.com</a>
+  </div>
+</div>
