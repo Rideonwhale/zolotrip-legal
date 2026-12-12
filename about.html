@@ -4,85 +4,157 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Why I built ZoloTrip</title>
-<meta name="description" content="ZoloTrip was built by two founders in Renukoot, Uttar Pradesh — after one trip taken alone, and after noticing that nobody can compare what the shop next door charges. This is the story and the people behind it.">
+<meta name="description" content="ZoloTrip was built by two founders in Renukoot, Uttar Pradesh — after one trip taken alone, and after noticing that nobody can compare what the shop next door charges.">
 <style>
-  :root { --ink:#1d2430; --soft:#5a6675; --line:#e2e6ec; --accent:#0f6e5c; --tint:#f4f9f7; --warn:#8a4b12; }
-  * { box-sizing:border-box; }
-  body {
-    margin:0; padding:0 20px 64px;
-    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-    color:var(--ink); background:#fbfcfd;
+  :root{
+    --bg:#06302A; --bg2:#0A3D35; --line:#145045;
+    --ink:#FFFFFF; --soft:#A9CCC2; --mint:#5FD9BC;
+    --amber:#FFB23F; --logo:#0E8C73;
   }
-  main { max-width:860px; margin:0 auto; }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  a{color:var(--mint)}
 
-  .top { text-align:center; padding:48px 0 8px; }
-  .pill {
-    display:inline-block; background:var(--tint); color:var(--accent);
-    border:1px solid #cfe4de; border-radius:999px;
+  /* ---------- upar wali patti ---------- */
+  .nav{
+    position:sticky; top:0; z-index:20;
+    background:var(--bg); border-bottom:1px solid var(--line);
+  }
+  .nav-in{
+    max-width:1100px; margin:0 auto; padding:14px 20px;
+    display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  }
+  .brand{display:flex; align-items:center; gap:9px; text-decoration:none; margin-right:14px}
+  .mark{
+    width:30px; height:30px; border-radius:9px; background:var(--logo);
+    display:flex; align-items:center; justify-content:center;
+    color:#fff; font-weight:800; font-size:1.05rem;
+  }
+  .brand .nm{font-weight:800; font-size:1.12rem; color:#fff}
+  .brand .nm span{color:var(--amber)}
+
+  .links{display:flex; align-items:center; gap:4px; flex-wrap:wrap; flex:1}
+  .links a{
+    color:var(--soft); text-decoration:none; font-size:.95rem;
+    padding:7px 11px; border-radius:8px;
+  }
+  .links a:hover{color:#fff; background:var(--bg2)}
+  .links a.on{color:#fff; background:var(--bg2)}
+
+  .cta{display:flex; align-items:center; gap:9px}
+  .ghost{
+    color:var(--soft); text-decoration:none; font-size:.9rem;
+    border:1px solid var(--line); border-radius:999px; padding:6px 14px;
+  }
+  .ghost:hover{color:#fff}
+  .btn{
+    background:var(--amber); color:#06302A; text-decoration:none;
+    font-weight:700; font-size:.95rem; border-radius:999px; padding:9px 20px;
+  }
+
+  /* ---------- page ---------- */
+  main{max-width:860px; margin:0 auto; padding:0 20px 72px}
+
+  .top{text-align:center; padding:46px 0 8px}
+  .pill{
+    display:inline-block; background:var(--bg2); color:var(--mint);
+    border:1px solid var(--line); border-radius:999px;
     padding:7px 16px; font-size:.86rem; font-weight:600;
   }
-  h1 { font-size:2rem; line-height:1.22; margin:18px 0 40px; text-align:center; }
+  h1{font-size:2.1rem; line-height:1.2; margin:18px 0 42px; text-align:center}
+  h2{font-size:1.16rem; margin:46px 0 12px; padding-top:24px; border-top:1px solid var(--line)}
 
-  h2 { font-size:1.14rem; margin:44px 0 12px; padding-top:22px; border-top:1px solid var(--line); }
-  h3 { font-size:1rem; margin:22px 0 6px; color:var(--accent); }
-
-  /* ---------- People ---------- */
-  .person {
-    display:grid; grid-template-columns:200px 1fr; gap:34px;
-    align-items:start; margin:0 0 48px;
-  }
-  .who { text-align:center; }
-  .avatar {
+  .person{display:grid; grid-template-columns:200px 1fr; gap:36px; align-items:start; margin:0 0 48px}
+  .who{text-align:center}
+  .avatar{
     position:relative; width:200px; height:200px; border-radius:50%;
-    overflow:hidden; background:var(--tint); border:1px solid #cfe4de;
+    overflow:hidden; background:var(--bg2); border:1px solid var(--line);
     margin:0 auto 14px;
   }
-  .avatar .ini {
+  .avatar .ini{
     position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
-    font-size:3.2rem; font-weight:700; color:var(--accent); letter-spacing:1px;
+    font-size:3.2rem; font-weight:700; color:var(--mint);
   }
-  .avatar img {
-    position:absolute; inset:0; width:100%; height:100%;
-    object-fit:cover; display:block;
-  }
-  .who .nm { font-weight:700; font-size:1.06rem; }
-  .who .rl { color:var(--soft); font-size:.92rem; }
-  .bio p { margin:0 0 16px; font-size:1.04rem; }
-  .bio p:first-child { margin-top:-4px; }
-  .bio p:last-child { margin-bottom:0; }
-  .bio .mini {
-    font-size:.82rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
-    color:var(--accent); margin:28px 0 10px;
+  .avatar img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block}
+  .who .nm{font-weight:700; font-size:1.06rem}
+  .who .rl{color:var(--mint); font-size:.92rem}
+  .bio p{margin:0 0 16px; font-size:1.05rem; color:#E8F3EF}
+  .bio p:first-child{margin-top:-4px}
+  .bio p:last-child{margin-bottom:0}
+  .bio strong{color:#fff}
+  .mini{
+    font-size:.8rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
+    color:var(--amber); margin:30px 0 10px;
   }
 
-  @media (max-width:640px) {
-    .person { grid-template-columns:1fr; gap:18px; }
-    .avatar { width:150px; height:150px; }
-    .avatar .ini { font-size:2.4rem; }
-    h1 { font-size:1.6rem; }
+  .quote{
+    margin:34px 0; padding:8px 0 8px 20px; border-left:3px solid var(--amber);
+    font-size:1.12rem; line-height:1.55; color:#fff;
   }
 
-  .box {
-    background:#fff; border:1px solid var(--line); border-radius:12px;
-    padding:16px 18px; margin:24px 0;
-  }
-  .box.warn { background:#fdf6ee; border-color:#f0dcc3; }
-  .box h3 { margin-top:0; }
+  ul{padding-left:22px; margin:12px 0; color:#E8F3EF}
+  li{margin:8px 0}
+  li strong{color:#fff}
 
-  .quote {
-    margin:30px 0; padding:6px 0 6px 20px; border-left:3px solid var(--accent);
-    font-size:1.1rem; line-height:1.55;
+  .card{
+    background:var(--bg2); border:1px solid var(--line); border-radius:14px;
+    padding:18px 20px; margin:26px 0;
   }
+  .card h3{margin:0 0 8px; font-size:1rem; color:var(--amber)}
+  .card p{margin:0; color:#E8F3EF}
+  .fine{color:var(--soft); font-size:.9rem}
 
-  ul { padding-left:22px; margin:10px 0; }
-  li { margin:6px 0; }
-  a { color:var(--accent); }
-  code { background:#eef1f5; padding:1px 5px; border-radius:4px; font-size:.88em; }
-  footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--soft); font-size:.88rem; }
-  .fine { color:var(--soft); font-size:.88rem; }
+  footer{border-top:1px solid var(--line); margin-top:56px}
+  .foot-in{
+    max-width:860px; margin:0 auto; padding:24px 20px 48px;
+    color:var(--soft); font-size:.9rem;
+    display:flex; gap:8px 18px; flex-wrap:wrap; align-items:center;
+  }
+  .foot-in a{color:var(--soft); text-decoration:none}
+  .foot-in a:hover{color:#fff}
+
+  @media (max-width:760px){
+    .person{grid-template-columns:1fr; gap:18px}
+    .avatar{width:150px; height:150px}
+    .avatar .ini{font-size:2.4rem}
+    h1{font-size:1.6rem}
+    .nav-in{padding:12px 16px; gap:8px}
+    .links{order:3; width:100%; gap:2px}
+    .links a{padding:6px 9px; font-size:.9rem}
+    .cta{margin-left:auto}
+    .btn{padding:8px 15px; font-size:.9rem}
+  }
 </style>
 </head>
 <body>
+
+<!-- ============ upar wali patti ============ -->
+<div class="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html">
+      <span class="mark">Z</span>
+      <span class="nm">Zolo<span>Trip</span></span>
+    </a>
+
+    <nav class="links">
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#safety">Safety</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#legal">Legal</a>
+      <a class="on" href="about.html">About</a>
+    </nav>
+
+    <div class="cta">
+      <a class="ghost" href="hi.html">&#2361;&#2367;&#2344;&#2381;&#2342;&#2368;</a>
+      <a class="btn" href="index.html#get">Get the app</a>
+    </div>
+  </div>
+</div>
+
 <main>
 
 <div class="top">
@@ -103,13 +175,9 @@
   </div>
 
   <div class="bio">
-    <p>
-      I'm <strong>Amritesh Chauhan</strong>, founder of ZoloTrip.
-    </p>
+    <p>I'm <strong>Amritesh Chauhan</strong>, founder of ZoloTrip.</p>
 
-    <p>
-      In <strong>May 2025</strong> I went travelling on my own.
-    </p>
+    <p>In <strong>May 2025</strong> I went travelling on my own.</p>
 
     <p>
       Nothing dramatic went wrong. What went wrong was everything ordinary.
@@ -139,16 +207,13 @@
 
     <p class="mini">The second thing I noticed</p>
 
-    <p>
-      The trip started it. What kept it going was something I saw at home.
-    </p>
+    <p>The trip started it. What kept it going was something I saw at home.</p>
 
     <p>
       Everyone around me had started ordering everything from a delivery app —
-      Zepto, Blinkit, whichever one was open. Nobody thought about
-      <strong>the shop two streets away any more</strong>. Not because it was
-      worse, and not because it cost more. Because nobody could see what it
-      charged.
+      Zepto, Blinkit, whichever one was open. Nobody thought about <strong>the
+      shop two streets away any more</strong>. Not because it was worse, and
+      not because it cost more. Because nobody could see what it charged.
     </p>
 
     <p>
@@ -164,8 +229,7 @@
       So I built that in. <strong>ZoloTrip shows you what the shops near you
       are charging</strong>, at the price the shopkeeper himself has set —
       side by side, so you can decide for yourself. We do not tell you where
-      to buy. We do not mark the price up and we do not take a cut from your
-      side of it. We just stop you from choosing blind. The same goes for
+      to buy. We just stop you from choosing blind. The same goes for
       restaurants: their menu, their prices, their own offers, visible before
       you order — not after the bill comes.
     </p>
@@ -199,9 +263,7 @@
   </div>
 
   <div class="bio">
-    <p>
-      ZoloTrip's second founder.
-    </p>
+    <p>ZoloTrip's second founder.</p>
   </div>
 </div>
 
@@ -213,7 +275,7 @@
 
 <h2>What ZoloTrip actually does</h2>
 
-<p>
+<p class="fine">
   Everything in the app comes from one of those two things — a trip that went
   wrong in ordinary ways, or a shop nobody could find:
 </p>
@@ -239,13 +301,14 @@
 </ul>
 
 <p class="fine">
-  ZoloTrip comes out of <strong>Renukoot, Uttar Pradesh</strong> — a town like
-  the ones it is built for, not a metro. The people behind it travel the same
-  roads and buy from the same shops as the people using it.
+  ZoloTrip comes out of <strong style="color:#fff">Renukoot, Uttar
+  Pradesh</strong> — a town like the ones it is built for, not a metro. The
+  people behind it travel the same roads and buy from the same shops as the
+  people using it.
 </p>
 
 <h2>Where this goes</h2>
-<p>
+<p class="fine">
   ZoloTrip is early, and we would rather say that than pretend otherwise. It
   is being built one real problem at a time, in the order those problems
   actually cost someone a day or a rupee. If something in it is broken, or
@@ -253,27 +316,26 @@
   two-person team, that email reaches the person who can fix it.
 </p>
 
-<div class="box warn">
+<div class="card">
   <h3>Contact</h3>
-  <p style="margin:0">
+  <p>
     Support, feedback, a bug, or a partnership —
     <a href="mailto:zolotrip.help@gmail.com">zolotrip.help@gmail.com</a><br>
     Renukoot, Uttar Pradesh, India
   </p>
 </div>
 
-<p class="fine">
-  ZoloTrip (<code>com.civorra.zolotrip</code>) is published under
-  <strong>Civorra</strong>, a GST-registered sole proprietorship in Renukoot,
-  Uttar Pradesh — the registered business behind the app.
-</p>
+</main>
 
 <footer>
-  ZoloTrip — Safar bhi, Saathi bhi. ·
-  <a href="privacy.html">Privacy policy</a> ·
-  <a href="delete-account.html">Delete your account</a>
+  <div class="foot-in">
+    <span>ZoloTrip — Safar bhi, Saathi bhi.</span>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="delete-account.html">Delete your account</a>
+  </div>
 </footer>
 
-</main>
 </body>
 </html>
