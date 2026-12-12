@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why I built ZoloTrip</title>
+<meta name="description" content="ZoloTrip was built by two founders in Renukoot, Uttar Pradesh — after one trip taken alone, and after noticing that nobody can compare what the shop next door charges. This is the story and the people behind it.">
+<style>
+  :root { --ink:#1d2430; --soft:#5a6675; --line:#e2e6ec; --accent:#0f6e5c; --tint:#f4f9f7; --warn:#8a4b12; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; padding:0 20px 64px;
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    color:var(--ink); background:#fbfcfd;
+  }
+  main { max-width:860px; margin:0 auto; }
+
+  .top { text-align:center; padding:48px 0 8px; }
+  .pill {
+    display:inline-block; background:var(--tint); color:var(--accent);
+    border:1px solid #cfe4de; border-radius:999px;
+    padding:7px 16px; font-size:.86rem; font-weight:600;
+  }
+  h1 { font-size:2rem; line-height:1.22; margin:18px 0 40px; text-align:center; }
+
+  h2 { font-size:1.14rem; margin:44px 0 12px; padding-top:22px; border-top:1px solid var(--line); }
+  h3 { font-size:1rem; margin:22px 0 6px; color:var(--accent); }
+
+  /* ---------- People ---------- */
+  .person {
+    display:grid; grid-template-columns:200px 1fr; gap:34px;
+    align-items:start; margin:0 0 48px;
+  }
+  .who { text-align:center; }
+  .avatar {
+    position:relative; width:200px; height:200px; border-radius:50%;
+    overflow:hidden; background:var(--tint); border:1px solid #cfe4de;
+    margin:0 auto 14px;
+  }
+  .avatar .ini {
+    position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    font-size:3.2rem; font-weight:700; color:var(--accent); letter-spacing:1px;
+  }
+  .avatar img {
+    position:absolute; inset:0; width:100%; height:100%;
+    object-fit:cover; display:block;
+  }
+  .who .nm { font-weight:700; font-size:1.06rem; }
+  .who .rl { color:var(--soft); font-size:.92rem; }
+  .bio p { margin:0 0 16px; font-size:1.04rem; }
+  .bio p:first-child { margin-top:-4px; }
+  .bio p:last-child { margin-bottom:0; }
+  .bio .mini {
+    font-size:.82rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--accent); margin:28px 0 10px;
+  }
+
+  @media (max-width:640px) {
+    .person { grid-template-columns:1fr; gap:18px; }
+    .avatar { width:150px; height:150px; }
+    .avatar .ini { font-size:2.4rem; }
+    h1 { font-size:1.6rem; }
+  }
+
+  .box {
+    background:#fff; border:1px solid var(--line); border-radius:12px;
+    padding:16px 18px; margin:24px 0;
+  }
+  .box.warn { background:#fdf6ee; border-color:#f0dcc3; }
+  .box h3 { margin-top:0; }
+
+  .quote {
+    margin:30px 0; padding:6px 0 6px 20px; border-left:3px solid var(--accent);
+    font-size:1.1rem; line-height:1.55;
+  }
+
+  ul { padding-left:22px; margin:10px 0; }
+  li { margin:6px 0; }
+  a { color:var(--accent); }
+  code { background:#eef1f5; padding:1px 5px; border-radius:4px; font-size:.88em; }
+  footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--soft); font-size:.88rem; }
+  .fine { color:var(--soft); font-size:.88rem; }
+</style>
+</head>
+<body>
+<main>
+
+<div class="top">
+  <span class="pill">&#10084;&#65039; built by someone who travelled alone</span>
+</div>
+
+<h1>Why I built ZoloTrip</h1>
+
+<!-- ============ Founder ============ -->
+<div class="person">
+  <div class="who">
+    <div class="avatar">
+      <span class="ini">AC</span>
+      <img src="amritesh.jpg" alt="Amritesh Chauhan" onerror="this.remove()">
+    </div>
+    <div class="nm">Amritesh Chauhan</div>
+    <div class="rl">Founder &amp; CEO</div>
+  </div>
+
+  <div class="bio">
+    <p>
+      I'm <strong>Amritesh Chauhan</strong>, founder of ZoloTrip.
+    </p>
+
+    <p>
+      In <strong>May 2025</strong> I went travelling on my own.
+    </p>
+
+    <p>
+      Nothing dramatic went wrong. What went wrong was everything ordinary.
+      There was <strong>nobody to go with</strong> — I asked around and no one
+      was free, so I went alone, and alone is a very different trip. There was
+      <strong>no one to show me the place</strong>; the guides I found either
+      wanted too much or knew less than I did. And there was the smallest
+      problem of all, the one nobody writes about: <strong>where do I
+      eat</strong>. Not a good restaurant — just a clean plate of food at a
+      fair price, somewhere I had never been.
+    </p>
+
+    <p>
+      Every one of those is a solved problem in a big city. None of them is
+      solved in the places most of us actually travel to. You end up asking
+      strangers, paying too much, eating badly, and losing the first day of a
+      four-day trip just working out how the town functions.
+    </p>
+
+    <p>
+      I came back and kept thinking about one thing: <strong>why is there no
+      single place for all of this?</strong> Not one app for hotels, another
+      for taxis, another for food, and nothing at all for the part that
+      matters most — finding people to travel with. One place. For the
+      traveller who did not go with a group, and did not want to.
+    </p>
+
+    <p class="mini">The second thing I noticed</p>
+
+    <p>
+      The trip started it. What kept it going was something I saw at home.
+    </p>
+
+    <p>
+      Everyone around me had started ordering everything from a delivery app —
+      Zepto, Blinkit, whichever one was open. Nobody thought about
+      <strong>the shop two streets away any more</strong>. Not because it was
+      worse, and not because it cost more. Because nobody could see what it
+      charged.
+    </p>
+
+    <p>
+      That is the part that bothered me. Online is not always cheaper —
+      sometimes the same item costs more on an app than in the shop down the
+      road, and <strong>almost nobody checks</strong>. And it is not only
+      online against local. One local shop charges more than another local
+      shop, on the very same item, in the very same market. People have always
+      known this. They have just never had a way to look.
+    </p>
+
+    <p>
+      So I built that in. <strong>ZoloTrip shows you what the shops near you
+      are charging</strong>, at the price the shopkeeper himself has set —
+      side by side, so you can decide for yourself. We do not tell you where
+      to buy. We do not mark the price up and we do not take a cut from your
+      side of it. We just stop you from choosing blind. The same goes for
+      restaurants: their menu, their prices, their own offers, visible before
+      you order — not after the bill comes.
+    </p>
+
+    <p>
+      And this is not only for the person buying. A kirana shop or a small
+      restaurant in a town like mine has no way to be found online at all.
+      <strong>ZoloTrip puts it on the map</strong>, with its own stock and its
+      own prices, next to everyone else's — which is all most of these shops
+      ever needed.
+    </p>
+
+    <p>
+      That is ZoloTrip. I started building it after that trip and I have not
+      stopped since. We are two people — not a company with a support queue
+      between you and whoever can actually help. If something in this app is
+      wrong, the person who reads your email is the person who fixes it.
+    </p>
+  </div>
+</div>
+
+<!-- ============ Co-founder ============ -->
+<div class="person">
+  <div class="who">
+    <div class="avatar">
+      <span class="ini">RC</span>
+      <img src="ramawadesh.jpg" alt="Ramawadesh Chauhan" onerror="this.remove()">
+    </div>
+    <div class="nm">Ramawadesh Chauhan</div>
+    <div class="rl">Co-founder</div>
+  </div>
+
+  <div class="bio">
+    <p>
+      ZoloTrip's second founder.
+    </p>
+  </div>
+</div>
+
+<div class="quote">
+  A trip is not ruined by one big problem. It is ruined by ten small ones that
+  nobody built anything for. And a local shop does not lose to a better shop.
+  It loses to one that can be seen.
+</div>
+
+<h2>What ZoloTrip actually does</h2>
+
+<p>
+  Everything in the app comes from one of those two things — a trip that went
+  wrong in ordinary ways, or a shop nobody could find:
+</p>
+
+<ul>
+  <li><strong>Travel companions</strong> — post a trip or a plan, and find
+      people going the same way. There are women-only and seniors-only
+      options, because "find people to travel with" means nothing if it is not
+      safe.</li>
+  <li><strong>Shops near you, with their prices</strong> — search for a thing
+      you need and see which shops around you have it and what each one
+      charges, as the shopkeeper set it. Compare, then decide. Order from the
+      shop's own list, and the order lands on that shop's own board.</li>
+  <li><strong>Restaurants</strong> — the real menu with real prices and the
+      restaurant's own offers, before you order instead of after the bill.</li>
+  <li><strong>Rooms, hotels and taxis</strong> — listed by the people who
+      actually run them, with the price and the location on a map.</li>
+  <li><strong>Ground reports</strong> — what a place is like right now, from
+      people who are there now, not from a review written in 2019.</li>
+  <li><strong>SOS</strong> — one button that reaches your own emergency
+      contacts with your location. Travelling alone is wonderful. It should
+      not be unprotected.</li>
+</ul>
+
+<p class="fine">
+  ZoloTrip comes out of <strong>Renukoot, Uttar Pradesh</strong> — a town like
+  the ones it is built for, not a metro. The people behind it travel the same
+  roads and buy from the same shops as the people using it.
+</p>
+
+<h2>Where this goes</h2>
+<p>
+  ZoloTrip is early, and we would rather say that than pretend otherwise. It
+  is being built one real problem at a time, in the order those problems
+  actually cost someone a day or a rupee. If something in it is broken, or
+  something you needed on your own trip is missing, write to us — on a
+  two-person team, that email reaches the person who can fix it.
+</p>
+
+<div class="box warn">
+  <h3>Contact</h3>
+  <p style="margin:0">
+    Support, feedback, a bug, or a partnership —
+    <a href="mailto:zolotrip.help@gmail.com">zolotrip.help@gmail.com</a><br>
+    Renukoot, Uttar Pradesh, India
+  </p>
+</div>
+
+<p class="fine">
+  ZoloTrip (<code>com.civorra.zolotrip</code>) is published under
+  <strong>Civorra</strong>, a GST-registered sole proprietorship in Renukoot,
+  Uttar Pradesh — the registered business behind the app.
+</p>
+
+<footer>
+  ZoloTrip — Safar bhi, Saathi bhi. ·
+  <a href="privacy.html">Privacy policy</a> ·
+  <a href="delete-account.html">Delete your account</a>
+</footer>
+
+</main>
+</body>
+</html>
